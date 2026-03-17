@@ -1,6 +1,6 @@
 cask "cmake-app" do
-  version "4.2.3"
-  sha256 "d3ac47185cbad9e264d7afac18eb964139f90a641f8442189e64d1da388f120d"
+  version "4.3.0"
+  sha256 "fd01c26fc9ed86e31ab808797ab7ece4a71eb1e705d1d2c12d814b2198add4ae"
 
   on_arm do
     depends_on macos: ">= :big_sur"
